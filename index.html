@@ -1,10 +1,211 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
-    <title>Joachim Samyn Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Mini-portfolio van Joachim Samyn - Designer & Content Creator, student PXL Digitale Vormgeving.">
+    <title>Joachim Samyn | Designer & Content Creator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="test.css">
+    <script defer src="script.js"></script>
 </head>
 <body>
-<h1>DIT IS MIJN WEBSITE</h1>
+
+<header class="site-header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">Joachim<span class="accent">.</span></a>
+        <button class="menu-toggle" aria-label="Menu openen" aria-expanded="false">☰</button>
+        <nav class="main-nav" aria-label="Hoofdnavigatie">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="aboutme.html">Over mij</a></li>
+                <li><a href="werkveld.html">Werkveldbezoek</a></li>
+                <li><a href="projecten.html">Projecten</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Joachim<br>Samyn</h1>
+            <p class="subtitle">Designer &amp; Content Creator</p>
+            <p class="tagline">
+                <span class="accent-text">21 | YouTuber.</span> Nauwkeurige en <span
+                    class="accent-text">ordelijke</span> vormgever met een <span
+                    class="accent-text">hart voor teamwork</span>, altijd <span class="accent-text">vriendelijk</span>
+                en <span class="accent-text">behulpzaam</span>.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projecten" class="btn btn-primary">Bekijk projecten</a>
+                <a href="werkveld.html" class="btn btn-outline">Mijn werkveldbezoek</a>
+            </div>
+        </div>
+    </section>
+    <section id="over-mij" class="section">
+        <div class="container">
+            <h2>Over <span class="accent">mij</span></h2>
+            <div class="about-grid">
+                <article class="card">
+                    <h3>Wie ben ik?</h3>
+                    <p>
+                        Ik ben Joachim, 21 jaar en student <strong>Digitale Vormgeving aan Hogeschool PXL</strong>.
+                        Naast mijn studies ben ik actief als YouTuber en content creator met een grote passie voor pretparken en achtbanen.
+                        Ik combineer mijn oog voor detail met een vlotte, behulpzame aanpak in teamverband.
+                    </p>
+                    <div class="mt-1">
+                        <a href="aboutme.html" class="btn btn-outline">Lees meer over mij</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projecten Sectie -->
+    <section id="projecten" class="section section-alt">
+        <div class="container">
+            <h2>Projects</h2>
+            <p class="section-intro">Een selectie van mijn creatieve werk: van YouTube-thumbnails en videoproducties tot schoolprojecten.</p>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <img src="portfolio-images/minaturwunderland-final.jpg" alt="Thumbnail Miniatur Wunderland Review en Uitleg" loading="lazy">
+                    <div class="project-info">
+                        <span class="tag">Buitenschools | Content Creation</span>
+                        <h3>Miniatur Wunderland</h3>
+                        <p>
+                            <strong>Wat deed ik?</strong> Voor mijn YouTube-kanaal maakte ik een uitgebreide review en uitlegvideo over Miniatur Wunderland.
+                            Ik stond in voor het camerawerk ter plaatse, de volledige videomontage, de opvallende thumbnail met Photoshop en de titel-optimalisatie.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <img src="portfolio-images/plopsaland-hnsn-thumbnail.jpg" alt="Thumbnail De beste achtbaan in België" loading="lazy">
+                    <div class="project-info">
+                        <span class="tag">Buitenschools | YouTube &amp; Branding</span>
+                        <h3>De beste achtbaan in België?</h3>
+                        <p>
+                            <strong>Wat deed ik?</strong> Een review-video waarin ik topachtbanen in België (zoals in Plopsaland Belgium) analyseer.
+                            Ik focuste op krachtige compositie, contrast en leesbare typografie in de thumbnail om een hoge click-through rate te behalen.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <img src="portfolio-images/wiener-prater.jpg" alt="Thumbnail Wiener Prater Review" loading="lazy">
+                    <div class="project-info">
+                        <span class="tag">Buitenschools | Storytelling</span>
+                        <h3>Wiener Prater Review</h3>
+                        <p>
+                            <strong>Wat deed ik?</strong> Volledige reisvlog en review vanuit Wenen. Van script en opnames tot kleurcorrectie, sound design en het ontwerpen van de aantrekkelijke thumbnail in mijn herkenbare stijl.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Project 4  -->
+                <article class="project-card">
+                    <div class="project-placeholder">Schoolproject (PXL)</div>
+                    <div class="project-info">
+                        <span class="tag">Schoolproject | Web Essentials &amp; UI Design</span>
+                        <h3>[Titel van je schoolproject]</h3>
+                        <p>
+                            <strong>Vak:</strong> [Bv. UI Design / Web Essentials]<br>
+                            <strong>Wat deed ik zelf?</strong> [Beschrijf hier kort wat je taak was, welke tools je gebruikte zoals Figma/HTML/CSS, en wat je ervan geleerd hebt.]
+                        </p>
+
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-placeholder">Schoolproject (PXL)</div>
+                    <div class="project-info">
+                        <span class="tag">Schoolproject | Web Essentials &amp; UI Design</span>
+                        <h3>[Titel van je schoolproject]</h3>
+                        <p>
+                            <strong>Vak:</strong> [Bv. UI Design / Web Essentials]<br>
+                            <strong>Wat deed ik zelf?</strong> [Beschrijf hier kort wat je taak was, welke tools je gebruikte zoals Figma/HTML/CSS, en wat je ervan geleerd hebt.]
+                        </p>
+
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-placeholder">Schoolproject (PXL)</div>
+                    <div class="project-info">
+                        <span class="tag">Schoolproject | Web Essentials &amp; UI Design</span>
+                        <h3>[Titel van je schoolproject]</h3>
+                        <p>
+                            <strong>Vak:</strong> [Bv. UI Design / Web Essentials]<br>
+                            <strong>Wat deed ik zelf?</strong> [Beschrijf hier kort wat je taak was, welke tools je gebruikte zoals Figma/HTML/CSS, en wat je ervan geleerd hebt.]
+                        </p>
+
+                    </div>
+                </article>
+            </div>
+            <div class="text-center mt-2">
+                <a href="testprojecten.html" class="btn btn-primary">Bekijk projecten</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speciale Sectie  -->
+    <section id="speciaal" class="section">
+        <div class="container">
+            <h2>Achter de schermen: <span class="accent">Coaster &amp; Creator Setup</span></h2>
+            <div class="special-box">
+                <div class="special-text">
+                    <h3>Mijn top 3 eigenschappen als creator</h3>
+                    <ul class="stats-list">
+                        <li><strong>🎥 Filmen in beweging:</strong> Ervaring met stabiel en veilig filmen in drukke pretparkomgevingen.</li>
+                        <li><strong>🎨 Thumbnail-psychologie:</strong> Weten hoe kleuren, gezichtsuitdrukkingen en contrast direct de aandacht trekken.</li>
+                        <li><strong>🎢 Grootste passie:</strong> Achtbanen testen en die adrenaline vertalen naar een strak gemonteerd verhaal.</li>
+                    </ul>
+                    <p class="mt-1">
+                        <em>Leuk weetje:</em> Mijn favoriete soort projecten combineren reizen, techniek en visueel design. Precies die mix neem ik mee naar toekomstige stageplaatsen!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Sectie -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <ul class="contact-list">
+                <li>
+                    <span class="contact-icon" aria-hidden="true"></span>
+                    <a href="tel:+32489700309">+32 489 70 03 09</a>
+                </li>
+                <li>
+                    <span class="contact-icon" aria-hidden="true"></span>
+                    <a href="mailto:joachim.samyn@student.pxl.be">joachim.samyn@student.pxl.be</a>
+                </li>
+                <li>
+                    <span class="contact-icon" aria-hidden="true"></span>
+                    <a href="https://www.instagram.com/joachim_samyn" target="_blank" rel="noopener noreferrer">joachim_samyn</a>
+                </li>
+            </ul>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <hr class="accent-line">
+        <p>PXL Digitale Vormgeving &copy; 2026 Joachim Samyn</p>
+        <p><a href="privacy.txt" class="privacy-link">Privacy-richtlijnen</a></p>
+    </div>
+</footer>
+
+
 </body>
 </html>
